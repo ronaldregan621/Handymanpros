@@ -118,7 +118,158 @@
     "homeTypes": ["estate homes", "classic colonials", "modern homes"],
     "nearbyTowns": ["Westport", "Wilton", "Norwalk"],
     "coordinates": { "lat": 41.2000, "lng": -73.3815 }
+  },
+  {
+    "slug": "fairfield",
+    "name": "Fairfield",
+    "state": "CT",
+    "phone": "(475) 500-7126",
+    "neighborhoods": [],
+    "homeTypes": [],
+    "nearbyTowns": ["Westport",  "Trumbull",  "Easton"]
+  },
+  {
+    "slug": "trumbull",
+    "name": "Trumbull",
+    "state": "CT",
+    "phone": "(475) 500-7126",
+    "neighborhoods": [],
+    "homeTypes": [],
+    "nearbyTowns": ["Fairfield",  "Shelton",  "Monroe"]
+  },
+  {
+    "slug": "shelton",
+    "name": "Shelton",
+    "state": "CT",
+    "phone": "(475) 500-7126",
+    "neighborhoods": [],
+    "homeTypes": [],
+    "nearbyTowns": ["Trumbull",  "Monroe"]
+  },
+  {
+    "slug": "monroe",
+    "name": "Monroe",
+    "state": "CT",
+    "phone": "(475) 500-7126",
+    "neighborhoods": [],
+    "homeTypes": [],
+    "nearbyTowns": ["Trumbull",  "Shelton",  "Easton"]
+  },
+  {
+    "slug": "easton",
+    "name": "Easton",
+    "state": "CT",
+    "phone": "(475) 500-7126",
+    "neighborhoods": [],
+    "homeTypes": [],
+    "nearbyTowns": ["Weston",  "Redding",  "Fairfield"]
+  },
+  {
+    "slug": "redding",
+    "name": "Redding",
+    "state": "CT",
+    "phone": "(475) 500-7126",
+    "neighborhoods": [],
+    "homeTypes": [],
+    "nearbyTowns": ["Easton",  "Weston",  "Ridgefield"]
+  },
+  {
+    "slug": "ridgefield",
+    "name": "Ridgefield",
+    "state": "CT",
+    "phone": "(475) 500-7126",
+    "neighborhoods": [],
+    "homeTypes": [],
+    "nearbyTowns": ["Redding",  "Wilton"]
+  },
+  {
+    "slug": "white-plains",
+    "name": "White Plains",
+    "state": "NY",
+    "phone": "(475) 500-7126",
+    "neighborhoods": [],
+    "homeTypes": [],
+    "nearbyTowns": ["Scarsdale",  "Harrison"]
+  },
+  {
+    "slug": "scarsdale",
+    "name": "Scarsdale",
+    "state": "NY",
+    "phone": "(475) 500-7126",
+    "neighborhoods": [],
+    "homeTypes": [],
+    "nearbyTowns": ["White Plains",  "Bronxville",  "Mamaroneck"]
+  },
+  {
+    "slug": "rye",
+    "name": "Rye",
+    "state": "NY",
+    "phone": "(475) 500-7126",
+    "neighborhoods": [],
+    "homeTypes": [],
+    "nearbyTowns": ["Harrison",  "Mamaroneck"]
+  },
+  {
+    "slug": "larchmont",
+    "name": "Larchmont",
+    "state": "NY",
+    "phone": "(475) 500-7126",
+    "neighborhoods": [],
+    "homeTypes": [],
+    "nearbyTowns": ["Mamaroneck",  "New Rochelle",  "Scarsdale"]
+  },
+  {
+    "slug": "mamaroneck",
+    "name": "Mamaroneck",
+    "state": "NY",
+    "phone": "(475) 500-7126",
+    "neighborhoods": [],
+    "homeTypes": [],
+    "nearbyTowns": ["Larchmont",  "Rye",  "Harrison"]
+  },
+  {
+    "slug": "harrison",
+    "name": "Harrison",
+    "state": "NY",
+    "phone": "(475) 500-7126",
+    "neighborhoods": [],
+    "homeTypes": [],
+    "nearbyTowns": ["Rye",  "White Plains",  "Mamaroneck"]
+  },
+  {
+    "slug": "bronxville",
+    "name": "Bronxville",
+    "state": "NY",
+    "phone": "(475) 500-7126",
+    "neighborhoods": [],
+    "homeTypes": [],
+    "nearbyTowns": ["Scarsdale",  "Yonkers"]
+  },
+  {
+    "slug": "new-rochelle",
+    "name": "New Rochelle",
+    "state": "NY",
+    "phone": "(475) 500-7126",
+    "neighborhoods": [],
+    "homeTypes": [],
+    "nearbyTowns": ["Larchmont",  "Bronxville",  "Mamaroneck"]
+  },
+  {
+    "slug": "yonkers",
+    "name": "Yonkers",
+    "state": "NY",
+    "phone": "(475) 500-7126",
+    "neighborhoods": [],
+    "homeTypes": [],
+    "nearbyTowns": ["Bronxville",  "The Bronx"]
+  },
+  {
+    "slug": "the-bronx",
+    "name": "The Bronx",
+    "state": "NY",
+    "phone": "(475) 500-7126",
+    "neighborhoods": [],
+    "homeTypes": [],
+    "nearbyTowns": ["Yonkers"]
   }
 ]
-
-
