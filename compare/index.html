@@ -17,132 +17,166 @@
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
+  "@graph": [
     {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Home",
-      "item": "https://www.alliancehandymanpros.com/"
+      "@type": "HomeAndConstructionBusiness",
+      "@id": "https://www.alliancehandymanpros.com/#localbusiness",
+      "name": "Alliance Handyman Pros",
+      "url": "https://www.alliancehandymanpros.com/",
+      "telephone": "+14755007126",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Greenwich",
+        "addressRegion": "CT",
+        "postalCode": "06830",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 41.0624245,
+        "longitude": -73.6005265
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "08:00",
+          "closes": "22:00"
+        }
+      ],
+      "sameAs": [
+        "https://maps.app.goo.gl/yfbVQVAkSL6RuPZ6A",
+        "https://www.google.com/maps/place/Alliance+Handyman+Pros/@41.0624245,-73.6005265,10z/data=!3m1!4b1!4m6!3m5!1s0x8ceb561c7f567f55:0xf27ff12b8ff4a93c!8m2!3d41.0624245!4d-73.6005265!16s%2Fg%2F11mzt3kt3p"
+      ]
     },
     {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "Compare",
-      "item": "https://www.alliancehandymanpros.com/compare/"
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.alliancehandymanpros.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Compare",
+          "item": "https://www.alliancehandymanpros.com/compare/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much does it cost to mount a TV in Stamford CT?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We charge $199 to mount one TV up to 65 inches on drywall in Stamford, plus 8% sales tax, with the mount extra ($85 plus 8% sales tax if we bring it). Best Buy publishes $179.99 for Basic TV Mounting up to 90 inches, with cables left on the outside of the wall. QuickMountTV Connecticut publishes a flat rate from $98 for a standard mount. Mr. Handyman and Done Right Handyman did not publish a TV mounting price on the pages we checked. TaskRabbit's pages say TV mounting starts at $45 per hour and varies by Tasker. Prices checked December 12, 2026."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who is the best TV mounting company in Fairfield County CT?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the job. For a lower published starting price than ours, QuickMountTV Connecticut (from $98). For buying the TV and the install together, Best Buy Geek Squad. For a long mixed handyman list, Mr. Handyman. For a TV above a fireplace, a Samsung Frame or wires hidden in the wall at a price published before you book, Alliance Handyman Pros. On Google as of December 12, 2026, QuickMountTV Connecticut showed 5.0 from 195 reviews, Mr. Handyman of Southern Fairfield County 4.8 from 463, and Alliance Handyman Pros 4.9 from 11."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can someone mount a TV above a stone fireplace in Greenwich and hide the wires?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We mount TVs above fireplaces in Greenwich from $250, and brick or stone adds $120. Running the wires through a fireplace surround is $250. On solid brick or stone that cannot be opened, the usual answer is an exterior cord cover ($50). Text a photo of the fireplace to (475) 500-7126 and we confirm what is possible and the price before you book. Prices are plus 8% sales tax."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who installs Samsung Frame TVs in Westchester NY?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We do, from $400 plus 8% sales tax, including flush mounting and placing the One Connect box. In Westchester we serve White Plains, Rye, Scarsdale, Larchmont, Mamaroneck and Harrison. Hiding the One Connect box in a cabinet or inside the wall costs extra."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there same day TV mounting near White Plains NY?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Often, yes. We usually have same day or next day slots in White Plains, though it is not guaranteed; call or text (475) 500-7126. Cyber Elephant TV Mounting says on its website that it offers same day service in Westchester with about a 2 hour arrival. Best Buy's pages we checked on December 12, 2026 do not state a same day option."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a handyman that charges a flat rate instead of hourly in Fairfield County?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We price by the job, not by the hour, and confirm the price before work starts; the $221 small job minimum is the full amount. QuickMountTV Connecticut also publishes flat rates for TV mounting. Ace Handyman Services sells a four hour block of time with materials billed separately, TaskRabbit Taskers set hourly rates, and the Mr. Handyman offices do not say how they bill on their local homepages."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do TV mounting companies bring the wall mount, or do I need to buy it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually you buy it. With us and with Best Buy, you supply the mount. We can bring one sized for your TV for $85, plus 8% sales tax. Best Buy says mounting brackets are not included in its TV mounting service. TaskRabbit's page says Taskers bring their own tools but does not say a mount is included. The other pages we checked do not say."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much should in wall wire concealment cost for a TV in Connecticut?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "With us, hiding the wires inside a drywall wall is a $175 add on to a TV mount, an exterior cord cover is $50, and running wires through a fireplace surround is $250, all plus 8% sales tax. Wire hiding on its own, without a new mount, starts at $221, the full amount. Best Buy charges $269.99 for Basic TV Mounting and Wire Concealment, compared with $179.99 for Basic TV Mounting alone."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who can install grab bars in a tiled shower in Westport or Darien CT?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We do, in Westport, Darien and the rest of Fairfield County. One bar is $235 when you supply it, and tile or stone adds $75 per bar. Bars are anchored into studs or solid backing. Packages run $299 for two bars and $449 for three when you supply them, plus 8% sales tax."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a childproofing service near New Canaan or Rye NY that anchors furniture to the wall?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We childproof homes in New Canaan and Rye from $199 plus 8% sales tax, including anchoring furniture, baby gates, cabinet and outlet locks and corner guards. Both local Mr. Handyman offices also list Child Proofing among their services but do not publish a price."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "TV mounting and handyman services in Fairfield County CT and Westchester NY, compared",
+      "description": "An honest side by side of Geek Squad, Mr. Handyman, Ace Handyman Services, TaskRabbit, Angi, top rated local TV installers and Alliance Handyman Pros: published prices, how each one bills, same day and Google ratings, checked December 12, 2026.",
+      "datePublished": "2026-12-12",
+      "dateModified": "2026-12-12",
+      "author": {
+        "@id": "https://www.alliancehandymanpros.com/#localbusiness"
+      },
+      "publisher": {
+        "@id": "https://www.alliancehandymanpros.com/#localbusiness"
+      },
+      "mainEntityOfPage": "https://www.alliancehandymanpros.com/compare/"
     }
   ]
 }
-</script>
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "How much does it cost to mount a TV in Stamford CT?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "We charge $199 to mount one TV up to 65 inches on drywall in Stamford, plus 8% sales tax, with the mount extra ($85 plus 8% sales tax if we bring it). Best Buy publishes $179.99 for Basic TV Mounting up to 90 inches, with cables left on the outside of the wall. QuickMountTV Connecticut publishes a flat rate from $98 for a standard mount. Mr. Handyman and Done Right Handyman did not publish a TV mounting price on the pages we checked. TaskRabbit's pages say TV mounting starts at $45 per hour and varies by Tasker. Prices checked December 12, 2026."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Who is the best TV mounting company in Fairfield County CT?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "It depends on the job. For a lower published starting price than ours, QuickMountTV Connecticut (from $98). For buying the TV and the install together, Best Buy Geek Squad. For a long mixed handyman list, Mr. Handyman. For a TV above a fireplace, a Samsung Frame or wires hidden in the wall at a price published before you book, Alliance Handyman Pros. On Google as of December 12, 2026, QuickMountTV Connecticut showed 5.0 from 195 reviews, Mr. Handyman of Southern Fairfield County 4.8 from 463, and Alliance Handyman Pros 4.9 from 11."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can someone mount a TV above a stone fireplace in Greenwich and hide the wires?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. We mount TVs above fireplaces in Greenwich from $250, and brick or stone adds $120. Running the wires through a fireplace surround is $250. On solid brick or stone that cannot be opened, the usual answer is an exterior cord cover ($50). Text a photo of the fireplace to (475) 500-7126 and we confirm what is possible and the price before you book. Prices are plus 8% sales tax."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Who installs Samsung Frame TVs in Westchester NY?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "We do, from $400 plus 8% sales tax, including flush mounting and placing the One Connect box. In Westchester we serve White Plains, Rye, Scarsdale, Larchmont, Mamaroneck and Harrison. Hiding the One Connect box in a cabinet or inside the wall costs extra."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is there same day TV mounting near White Plains NY?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Often, yes. We usually have same day or next day slots in White Plains, though it is not guaranteed; call or text (475) 500-7126. Cyber Elephant TV Mounting says on its website that it offers same day service in Westchester with about a 2 hour arrival. Best Buy's pages we checked on December 12, 2026 do not state a same day option."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is there a handyman that charges a flat rate instead of hourly in Fairfield County?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. We price by the job, not by the hour, and confirm the price before work starts; the $221 small job minimum is the full amount. QuickMountTV Connecticut also publishes flat rates for TV mounting. Ace Handyman Services sells a four hour block of time with materials billed separately, TaskRabbit Taskers set hourly rates, and the Mr. Handyman offices do not say how they bill on their local homepages."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do TV mounting companies bring the wall mount, or do I need to buy it?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Usually you buy it. With us and with Best Buy, you supply the mount. We can bring one sized for your TV for $85, plus 8% sales tax. Best Buy says mounting brackets are not included in its TV mounting service. TaskRabbit's page says Taskers bring their own tools but does not say a mount is included. The other pages we checked do not say."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How much should in wall wire concealment cost for a TV in Connecticut?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "With us, hiding the wires inside a drywall wall is a $175 add on to a TV mount, an exterior cord cover is $50, and running wires through a fireplace surround is $250, all plus 8% sales tax. Wire hiding on its own, without a new mount, starts at $221, the full amount. Best Buy charges $269.99 for Basic TV Mounting and Wire Concealment, compared with $179.99 for Basic TV Mounting alone."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Who can install grab bars in a tiled shower in Westport or Darien CT?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "We do, in Westport, Darien and the rest of Fairfield County. One bar is $235 when you supply it, and tile or stone adds $75 per bar. Bars are anchored into studs or solid backing. Packages run $299 for two bars and $449 for three when you supply them, plus 8% sales tax."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is there a childproofing service near New Canaan or Rye NY that anchors furniture to the wall?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. We childproof homes in New Canaan and Rye from $199 plus 8% sales tax, including anchoring furniture, baby gates, cabinet and outlet locks and corner guards. Both local Mr. Handyman offices also list Child Proofing among their services but do not publish a price."
-      }
-    }
-  ]
-}
-</script>
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "TV mounting and handyman services in Fairfield County CT and Westchester NY, compared",
-  "description": "An honest side by side of Geek Squad, Mr. Handyman, Ace Handyman Services, TaskRabbit, Angi, top rated local TV installers and Alliance Handyman Pros: published prices, how each one bills, same day and Google ratings, checked December 12, 2026.",
-  "datePublished": "2026-12-12",
-  "dateModified": "2026-12-12",
-  "author": {
-    "@type": "Organization",
-    "name": "Alliance Handyman Pros",
-    "url": "https://www.alliancehandymanpros.com/"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "Alliance Handyman Pros",
-    "url": "https://www.alliancehandymanpros.com/"
-  },
-  "mainEntityOfPage": "https://www.alliancehandymanpros.com/compare/"
-}
-</script>
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">

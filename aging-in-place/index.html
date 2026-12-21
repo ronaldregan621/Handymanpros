@@ -20,73 +20,133 @@
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://www.alliancehandymanpros.com/ahp-logo.png">
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-      {"@type":"ListItem","position":1,"name":"Home","item":"https://www.alliancehandymanpros.com/"},
-      {"@type":"ListItem","position":2,"name":"Aging in Place","item":"https://www.alliancehandymanpros.com/aging-in-place/"}
-    ]
-  }
-  </script>
-  <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Service",
-  "name": "Aging in Place Home Modifications",
-  "provider": {
-    "@type": "Organization",
-    "name": "Alliance Handyman Pros",
-    "url": "https://www.alliancehandymanpros.com",
-    "telephone": "+14755007126"
-  },
-  "areaServed": {
-    "@type": "State",
-    "name": "Connecticut"
-  },
-  "description": "Grab bar installation, handrails, threshold ramps, safety lighting, smoke and CO detector service, and ongoing home maintenance for seniors aging in place across Fairfield County CT.",
-  "serviceType": "Home Safety Modification",
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "11",
-    "bestRating": "5",
-    "worstRating": "1"
-  }
-}
-</script>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "What home modifications help seniors age in place safely?",
-        "acceptedAnswer": {"@type":"Answer","text":"The highest impact modifications are grab bars in bathrooms near toilets and in showers, reinforced handrails on all staircases, threshold ramps over raised door saddles, improved lighting in hallways and stairwells, lever style door handles, and non slip surfaces in bathrooms. These address the five most common fall locations in a home for adults over 65."}
+  "@graph": [
+    {
+      "@type": "HomeAndConstructionBusiness",
+      "@id": "https://www.alliancehandymanpros.com/#localbusiness",
+      "name": "Alliance Handyman Pros",
+      "url": "https://www.alliancehandymanpros.com/",
+      "telephone": "+14755007126",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Greenwich",
+        "addressRegion": "CT",
+        "postalCode": "06830",
+        "addressCountry": "US"
       },
-      {
-        "@type": "Question",
-        "name": "Do I need a contractor or a handyman for aging in place modifications?",
-        "acceptedAnswer": {"@type":"Answer","text":"Most aging in place modifications do not require a licensed contractor. Grab bar installation, handrail reinforcement, threshold ramp installation, lighting upgrades, and door hardware changes are all handyman level work. Structural modifications like doorway widening or full bathroom conversions require a contractor. Alliance Handyman Pros handles all the non structural modifications and can advise on what, if anything, requires a licensed contractor."}
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 41.0624245,
+        "longitude": -73.6005265
       },
-      {
-        "@type": "Question",
-        "name": "How much do aging in place home modifications cost in Connecticut?",
-        "acceptedAnswer": {"@type":"Answer","text":"Basic safety modifications, grab bars, handrails, threshold ramps, and lighting, typically run $200 to $800 total depending on the number of locations and whether existing anchoring is adequate. This compares to $5,000 to $15,000 or more per month for assisted living in Fairfield County CT. A single bathroom safety visit from Alliance Handyman Pros is a fraction of one month in a memory care facility."}
-      },
-      {
-        "@type": "Question",
-        "name": "Can you help if I live out of state but need to handle a parent's home in Connecticut?",
-        "acceptedAnswer": {"@type":"Answer","text":"Yes. We work regularly with adult children who live outside Connecticut and need trusted, responsive service for a parent's home in Fairfield County. You can text or call, describe the situation, and we coordinate directly with your parent or with whoever has access to the home. We provide a full report of everything completed."}
-      },
-      {
-        "@type": "Question",
-        "name": "Do you handle ongoing maintenance for seniors who live alone?",
-        "acceptedAnswer": {"@type":"Answer","text":"Yes. Beyond safety modifications, we handle the regular home maintenance that becomes difficult or unsafe for older adults to do themselves: replacing light bulbs in high fixtures, changing smoke and CO detector batteries, checking and replacing weather stripping, tightening loose handrails, and dozens of other small tasks that pile up. Recurring service visits are available for families who want a consistent set of eyes on the home."}
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "08:00",
+          "closes": "22:00"
+        }
+      ],
+      "sameAs": [
+        "https://maps.app.goo.gl/yfbVQVAkSL6RuPZ6A",
+        "https://www.google.com/maps/place/Alliance+Handyman+Pros/@41.0624245,-73.6005265,10z/data=!3m1!4b1!4m6!3m5!1s0x8ceb561c7f567f55:0xf27ff12b8ff4a93c!8m2!3d41.0624245!4d-73.6005265!16s%2Fg%2F11mzt3kt3p"
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "11",
+        "bestRating": "5",
+        "worstRating": "1"
       }
-    ]
-  }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.alliancehandymanpros.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Aging in Place",
+          "item": "https://www.alliancehandymanpros.com/aging-in-place/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "name": "Aging in Place Home Modifications",
+      "provider": {
+        "@id": "https://www.alliancehandymanpros.com/#localbusiness"
+      },
+      "areaServed": {
+        "@type": "State",
+        "name": "Connecticut"
+      },
+      "description": "Grab bar installation, handrails, threshold ramps, safety lighting, smoke and CO detector service, and ongoing home maintenance for seniors aging in place across Fairfield County CT.",
+      "serviceType": "Home Safety Modification"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What home modifications help seniors age in place safely?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The highest impact modifications are grab bars in bathrooms near toilets and in showers, reinforced handrails on all staircases, threshold ramps over raised door saddles, improved lighting in hallways and stairwells, lever style door handles, and non slip surfaces in bathrooms. These address the five most common fall locations in a home for adults over 65."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need a contractor or a handyman for aging in place modifications?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most aging in place modifications do not require a licensed contractor. Grab bar installation, handrail reinforcement, threshold ramp installation, lighting upgrades, and door hardware changes are all handyman level work. Structural modifications like doorway widening or full bathroom conversions require a contractor. Alliance Handyman Pros handles all the non structural modifications and can advise on what, if anything, requires a licensed contractor."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much do aging in place home modifications cost in Connecticut?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Basic safety modifications, grab bars, handrails, threshold ramps, and lighting, typically run $200 to $800 total depending on the number of locations and whether existing anchoring is adequate. This compares to $5,000 to $15,000 or more per month for assisted living in Fairfield County CT. A single bathroom safety visit from Alliance Handyman Pros is a fraction of one month in a memory care facility."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you help if I live out of state but need to handle a parent's home in Connecticut?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We work regularly with adult children who live outside Connecticut and need trusted, responsive service for a parent's home in Fairfield County. You can text or call, describe the situation, and we coordinate directly with your parent or with whoever has access to the home. We provide a full report of everything completed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you handle ongoing maintenance for seniors who live alone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Beyond safety modifications, we handle the regular home maintenance that becomes difficult or unsafe for older adults to do themselves: replacing light bulbs in high fixtures, changing smoke and CO detector batteries, checking and replacing weather stripping, tightening loose handrails, and dozens of other small tasks that pile up. Recurring service visits are available for families who want a consistent set of eyes on the home."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

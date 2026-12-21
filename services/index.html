@@ -26,18 +26,67 @@
     <meta name="twitter:description" content="TV mounting from $199 plus tax, Samsung Frame installation, Ring & Nest smart home setup, and IKEA furniture assembly across Fairfield County CT. Transparent pricing. Call (475) 500-7126.">
     <meta name="twitter:image" content="https://www.alliancehandymanpros.com/ahp-logo.png">
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
+      "@type": "HomeAndConstructionBusiness",
+      "@id": "https://www.alliancehandymanpros.com/#localbusiness",
+      "name": "Alliance Handyman Pros",
+      "url": "https://www.alliancehandymanpros.com/",
+      "telephone": "+14755007126",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Greenwich",
+        "addressRegion": "CT",
+        "postalCode": "06830",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 41.0624245,
+        "longitude": -73.6005265
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "08:00",
+          "closes": "22:00"
+        }
+      ],
+      "sameAs": [
+        "https://maps.app.goo.gl/yfbVQVAkSL6RuPZ6A",
+        "https://www.google.com/maps/place/Alliance+Handyman+Pros/@41.0624245,-73.6005265,10z/data=!3m1!4b1!4m6!3m5!1s0x8ceb561c7f567f55:0xf27ff12b8ff4a93c!8m2!3d41.0624245!4d-73.6005265!16s%2Fg%2F11mzt3kt3p"
+      ]
+    },
+    {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.alliancehandymanpros.com/" },
-        { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.alliancehandymanpros.com/services/" }
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.alliancehandymanpros.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://www.alliancehandymanpros.com/services/"
+        }
       ]
-    }
-    </script>
-    <script type="application/ld+json">
+    },
     {
-      "@context": "https://schema.org",
       "@type": "ItemList",
       "name": "Alliance Handyman Pros Services",
       "url": "https://www.alliancehandymanpros.com/services/",
@@ -49,9 +98,15 @@
             "@type": "Service",
             "name": "TV Mounting",
             "description": "Professional TV mounting on drywall, brick, stone, and above fireplaces. Secure anchoring and clean alignment. $199 plus tax for TVs up to 65 inches on drywall.",
-            "provider": { "@type": "LocalBusiness", "name": "Alliance Handyman Pros" },
+            "provider": {
+              "@id": "https://www.alliancehandymanpros.com/#localbusiness"
+            },
             "areaServed": "Fairfield County, CT",
-            "offers": { "@type": "Offer", "price": "199", "priceCurrency": "USD" }
+            "offers": {
+              "@type": "Offer",
+              "price": "199",
+              "priceCurrency": "USD"
+            }
           }
         },
         {
@@ -61,7 +116,9 @@
             "@type": "Service",
             "name": "Samsung Frame Installation",
             "description": "No gap Samsung Frame TV mounting with One Connect box placement and full wire management.",
-            "provider": { "@type": "LocalBusiness", "name": "Alliance Handyman Pros" },
+            "provider": {
+              "@id": "https://www.alliancehandymanpros.com/#localbusiness"
+            },
             "areaServed": "Fairfield County, CT"
           }
         },
@@ -72,7 +129,9 @@
             "@type": "Service",
             "name": "Cable Concealment",
             "description": "In wall wire routing or paintable raceways so your TV setup looks finished.",
-            "provider": { "@type": "LocalBusiness", "name": "Alliance Handyman Pros" },
+            "provider": {
+              "@id": "https://www.alliancehandymanpros.com/#localbusiness"
+            },
             "areaServed": "Fairfield County, CT"
           }
         },
@@ -83,9 +142,15 @@
             "@type": "Service",
             "name": "Smart Home Installation",
             "description": "Ring doorbells, Nest cameras, smart locks, and security cameras installed and configured. Starts at $221.",
-            "provider": { "@type": "LocalBusiness", "name": "Alliance Handyman Pros" },
+            "provider": {
+              "@id": "https://www.alliancehandymanpros.com/#localbusiness"
+            },
             "areaServed": "Fairfield County, CT",
-            "offers": { "@type": "Offer", "price": "221", "priceCurrency": "USD" }
+            "offers": {
+              "@type": "Offer",
+              "price": "221",
+              "priceCurrency": "USD"
+            }
           }
         },
         {
@@ -95,118 +160,123 @@
             "@type": "Service",
             "name": "Furniture Assembly",
             "description": "IKEA, Wayfair, and more assembled quickly and placed exactly where you want it. Starts at $221.",
-            "provider": { "@type": "LocalBusiness", "name": "Alliance Handyman Pros" },
+            "provider": {
+              "@id": "https://www.alliancehandymanpros.com/#localbusiness"
+            },
             "areaServed": "Fairfield County, CT",
-            "offers": { "@type": "Offer", "price": "221", "priceCurrency": "USD" }
+            "offers": {
+              "@type": "Offer",
+              "price": "221",
+              "priceCurrency": "USD"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much does TV mounting cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mounting one TV up to 65 inches on drywall starts at $199. Above a fireplace starts at $250, a Samsung Frame TV at $400, and an outdoor TV at $540. Larger TVs, brick or stone walls, and extras like hiding wires add to that. You get an itemized total, with the 8% sales tax shown, before anything is booked. Text us a photo of the wall and we'll send your price, usually within 15 minutes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is sales tax included in your prices?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mounting and add on prices are before 8% sales tax. Every quote we send shows the tax line and the final total, so the number you agree to is the number you pay."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will there be any extra charges after the job?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We bring the standard tools for the job. Any additional hardware or supplies a specific job needs are the client's responsibility."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the TV mount included?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The base price assumes you already have a mount. If you need one, we can bring a mount sized for your TV for $85."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you hide the TV wires?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, two ways: Exterior cord cover ($50): a slim, paintable channel on the wall surface. Quick, and works on any wall. In wall concealment ($175): cables run inside the wall to a low plate, so nothing shows. Needs a drywall cavity without fire blocking. Running wires through a fireplace surround is $250. Wire hiding on its own, without a new mount, starts at $221."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How soon can you come?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Often the next day when you text, call or book online."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does it take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most single TV installs take 1 to 2 hours. Hiding wires in the wall or mounting on brick adds time."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I pay?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We're cashless. Your card is saved when you book, held 24 hours before the appointment, and charged only after the job is done. No deposit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is your cancellation policy?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cancel or reschedule free with at least 24 hours' notice. Cancellations under 24 hours may have a $75 fee."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you take down, move or remount a TV?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, we can."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are you insured?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, we carry general liability insurance. If your building needs a certificate of insurance (COI) before work, tell us when you book and we'll send it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What areas do you serve?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Fairfield County, Connecticut and Westchester County, New York, including Greenwich, Stamford, Darien, New Canaan, Norwalk, Westport, Rye, Harrison, Scarsdale and White Plains. Outside those? Text us your town and we'll confirm."
           }
         }
       ]
     }
-    </script>
-    <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "How much does TV mounting cost?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Mounting one TV up to 65 inches on drywall starts at $199. Above a fireplace starts at $250, a Samsung Frame TV at $400, and an outdoor TV at $540. Larger TVs, brick or stone walls, and extras like hiding wires add to that. You get an itemized total, with the 8% sales tax shown, before anything is booked. Text us a photo of the wall and we'll send your price, usually within 15 minutes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is sales tax included in your prices?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Mounting and add on prices are before 8% sales tax. Every quote we send shows the tax line and the final total, so the number you agree to is the number you pay."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Will there be any extra charges after the job?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "We bring the standard tools for the job. Any additional hardware or supplies a specific job needs are the client's responsibility."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is the TV mount included?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No. The base price assumes you already have a mount. If you need one, we can bring a mount sized for your TV for $85."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you hide the TV wires?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes, two ways: Exterior cord cover ($50): a slim, paintable channel on the wall surface. Quick, and works on any wall. In wall concealment ($175): cables run inside the wall to a low plate, so nothing shows. Needs a drywall cavity without fire blocking. Running wires through a fireplace surround is $250. Wire hiding on its own, without a new mount, starts at $221."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How soon can you come?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Often the next day when you text, call or book online."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How long does it take?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Most single TV installs take 1 to 2 hours. Hiding wires in the wall or mounting on brick adds time."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How do I pay?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "We're cashless. Your card is saved when you book, held 24 hours before the appointment, and charged only after the job is done. No deposit."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is your cancellation policy?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Cancel or reschedule free with at least 24 hours' notice. Cancellations under 24 hours may have a $75 fee."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you take down, move or remount a TV?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes, we can."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Are you insured?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes, we carry general liability insurance. If your building needs a certificate of insurance (COI) before work, tell us when you book and we'll send it."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What areas do you serve?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Fairfield County, Connecticut and Westchester County, New York, including Greenwich, Stamford, Darien, New Canaan, Norwalk, Westport, Rye, Harrison, Scarsdale and White Plains. Outside those? Text us your town and we'll confirm."
-      }
-    }
   ]
 }
-</script>
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">

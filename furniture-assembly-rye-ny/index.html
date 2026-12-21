@@ -15,62 +15,140 @@
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://www.alliancehandymanpros.com/ahp-logo.png">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
-    {"@type":"ListItem","position":1,"name":"Home","item":"https://www.alliancehandymanpros.com/"},
-    {"@type":"ListItem","position":2,"name":"Furniture Assembly","item":"https://www.alliancehandymanpros.com/furniture-assembly/"},
-    {"@type":"ListItem","position":3,"name":"Furniture Assembly Rye NY","item":"https://www.alliancehandymanpros.com/furniture-assembly-rye-ny/"}
-  ]}</script>
-  <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Service",
-  "name": "Furniture Assembly Service Rye NY",
-  "provider": {
-    "@type": "LocalBusiness",
-    "name": "Alliance Handyman Pros",
-    "telephone": "+14755007126",
-    "url": "https://www.alliancehandymanpros.com",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Rye",
-      "addressRegion": "NY",
-      "postalCode": "10580",
-      "addressCountry": "US"
+  "@graph": [
+    {
+      "@type": "HomeAndConstructionBusiness",
+      "@id": "https://www.alliancehandymanpros.com/#localbusiness",
+      "name": "Alliance Handyman Pros",
+      "url": "https://www.alliancehandymanpros.com/",
+      "telephone": "+14755007126",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Greenwich",
+        "addressRegion": "CT",
+        "postalCode": "06830",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 41.0624245,
+        "longitude": -73.6005265
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "08:00",
+          "closes": "22:00"
+        }
+      ],
+      "sameAs": [
+        "https://maps.app.goo.gl/yfbVQVAkSL6RuPZ6A",
+        "https://www.google.com/maps/place/Alliance+Handyman+Pros/@41.0624245,-73.6005265,10z/data=!3m1!4b1!4m6!3m5!1s0x8ceb561c7f567f55:0xf27ff12b8ff4a93c!8m2!3d41.0624245!4d-73.6005265!16s%2Fg%2F11mzt3kt3p"
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "11",
+        "bestRating": "5",
+        "worstRating": "1"
+      }
     },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": "40.9807",
-      "longitude": "-73.6837"
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.alliancehandymanpros.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Furniture Assembly",
+          "item": "https://www.alliancehandymanpros.com/furniture-assembly/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Furniture Assembly Rye NY",
+          "item": "https://www.alliancehandymanpros.com/furniture-assembly-rye-ny/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "name": "Furniture Assembly Service Rye NY",
+      "provider": {
+        "@id": "https://www.alliancehandymanpros.com/#localbusiness"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "Rye"
+      },
+      "description": "Professional furniture assembly in Rye, NY covering IKEA, Wayfair, West Elm, Pottery Barn, and all major brands.",
+      "serviceType": "Furniture Assembly"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do you assemble furniture in Rye, NY?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We serve Rye and all of Westchester County with same day and next day furniture assembly. We handle IKEA, Wayfair, West Elm, Pottery Barn, RH, Crate and Barrel, and all other major brands."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What furniture brands do you assemble in Rye?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We assemble all major brands including IKEA (PAX, KALLAX, HEMNES, MALM, BESTA, BILLY), Wayfair, West Elm, Pottery Barn, Restoration Hardware, Crate and Barrel, Article, and CB2."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does furniture assembly cost in Rye, NY?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Alliance Handyman Pros charges a flat visit rate that covers the full job regardless of time. We do not charge by the hour. Call (475) 500-7126 or book online for exact pricing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you assemble furniture the same day in Rye?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We offer same day and next day visits across Rye and all of Westchester County. Book online or call (475) 500-7126 to check availability."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you anchor furniture to the wall after assembly?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Wall anchoring is included on all tall pieces including dressers, bookshelves, and wardrobes. IKEA ships anti tip straps with most tall furniture and we install them to wall framing as a standard part of every job. In older Rye homes with plaster walls we use the right anchors for the wall type."
+          }
+        }
+      ]
     }
-  },
-  "areaServed": {
-    "@type": "City",
-    "name": "Rye"
-  },
-  "description": "Professional furniture assembly in Rye, NY covering IKEA, Wayfair, West Elm, Pottery Barn, and all major brands.",
-  "serviceType": "Furniture Assembly",
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "11",
-    "bestRating": "5",
-    "worstRating": "1"
-  }
+  ]
 }
-</script>
-  <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
-    {"@type":"Question","name":"Do you assemble furniture in Rye, NY?",
-      "acceptedAnswer":{"@type":"Answer","text":"Yes. We serve Rye and all of Westchester County with same day and next day furniture assembly. We handle IKEA, Wayfair, West Elm, Pottery Barn, RH, Crate and Barrel, and all other major brands."}},
-    {"@type":"Question","name":"What furniture brands do you assemble in Rye?",
-      "acceptedAnswer":{"@type":"Answer","text":"We assemble all major brands including IKEA (PAX, KALLAX, HEMNES, MALM, BESTA, BILLY), Wayfair, West Elm, Pottery Barn, Restoration Hardware, Crate and Barrel, Article, and CB2."}},
-    {"@type":"Question","name":"How much does furniture assembly cost in Rye, NY?",
-      "acceptedAnswer":{"@type":"Answer","text":"Alliance Handyman Pros charges a flat visit rate that covers the full job regardless of time. We do not charge by the hour. Call (475) 500-7126 or book online for exact pricing."}},
-    {"@type":"Question","name":"Can you assemble furniture the same day in Rye?",
-      "acceptedAnswer":{"@type":"Answer","text":"Yes. We offer same day and next day visits across Rye and all of Westchester County. Book online or call (475) 500-7126 to check availability."}},
-    {"@type":"Question","name":"Do you anchor furniture to the wall after assembly?",
-      "acceptedAnswer":{"@type":"Answer","text":"Yes. Wall anchoring is included on all tall pieces including dressers, bookshelves, and wardrobes. IKEA ships anti tip straps with most tall furniture and we install them to wall framing as a standard part of every job. In older Rye homes with plaster walls we use the right anchors for the wall type."}}
-  ]}</script>
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">

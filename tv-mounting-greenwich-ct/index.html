@@ -30,45 +30,27 @@
 
   <!-- LocalBusiness + FAQ schema -->
   <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "@id": "https://www.alliancehandymanpros.com/tv-mounting-greenwich-ct/#breadcrumbs",
-      "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.alliancehandymanpros.com/" },
-        { "@type": "ListItem", "position": 2, "name": "TV Mounting Connecticut", "item": "https://www.alliancehandymanpros.com/tv-mounting-connecticut/" },
-        { "@type": "ListItem", "position": 3, "name": "TV Mounting Greenwich CT", "item": "https://www.alliancehandymanpros.com/tv-mounting-greenwich-ct/" }
-      ]
-    }
-  </script>
-  <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "LocalBusiness",
-      "@id": "https://www.alliancehandymanpros.com/tv-mounting-greenwich-ct/#localbusiness",
-      "name": "Alliance Handyman Pros - TV Mounting Greenwich",
-      "url": "https://www.alliancehandymanpros.com/tv-mounting-greenwich-ct/",
-      "telephone": "+1-475-500-7126",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "11"
-      },
-      "areaServed": {
-        "@type": "City",
-        "name": "Greenwich",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Greenwich",
-          "addressRegion": "CT",
-          "postalCode": "06830",
-          "addressCountry": "US"
-        }
+      "@type": "HomeAndConstructionBusiness",
+      "@id": "https://www.alliancehandymanpros.com/#localbusiness",
+      "name": "Alliance Handyman Pros",
+      "url": "https://www.alliancehandymanpros.com/",
+      "telephone": "+14755007126",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Greenwich",
+        "addressRegion": "CT",
+        "postalCode": "06830",
+        "addressCountry": "US"
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": 41.0262,
-        "longitude": -73.6282
+        "latitude": 41.0624245,
+        "longitude": -73.6005265
       },
       "openingHoursSpecification": [
         {
@@ -86,27 +68,54 @@
           "closes": "22:00"
         }
       ],
-      "makesOffer": [
+      "sameAs": [
+        "https://maps.app.goo.gl/yfbVQVAkSL6RuPZ6A",
+        "https://www.google.com/maps/place/Alliance+Handyman+Pros/@41.0624245,-73.6005265,10z/data=!3m1!4b1!4m6!3m5!1s0x8ceb561c7f567f55:0xf27ff12b8ff4a93c!8m2!3d41.0624245!4d-73.6005265!16s%2Fg%2F11mzt3kt3p"
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "11"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.alliancehandymanpros.com/tv-mounting-greenwich-ct/#service",
+      "name": "TV Mounting in Greenwich, CT",
+      "serviceType": "TV Mounting",
+      "provider": {
+        "@id": "https://www.alliancehandymanpros.com/#localbusiness"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "Greenwich"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.alliancehandymanpros.com/tv-mounting-greenwich-ct/#breadcrumbs",
+      "itemListElement": [
         {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "TV mounting"
-          }
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.alliancehandymanpros.com/"
         },
         {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Samsung Frame installation"
-          }
+          "@type": "ListItem",
+          "position": 2,
+          "name": "TV Mounting Connecticut",
+          "item": "https://www.alliancehandymanpros.com/tv-mounting-connecticut/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "TV Mounting Greenwich CT",
+          "item": "https://www.alliancehandymanpros.com/tv-mounting-greenwich-ct/"
         }
       ]
-    }
-  </script>
-  <script type="application/ld+json">
+    },
     {
-      "@context": "https://schema.org",
       "@type": "FAQPage",
       "@id": "https://www.alliancehandymanpros.com/tv-mounting-greenwich-ct/#faq",
       "mainEntity": [
@@ -152,6 +161,8 @@
         }
       ]
     }
+  ]
+}
   </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">

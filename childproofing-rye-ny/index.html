@@ -15,58 +15,136 @@
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://www.alliancehandymanpros.com/ahp-logo.png">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
-    {"@type":"ListItem","position":1,"name":"Home","item":"https://www.alliancehandymanpros.com/"},
-    {"@type":"ListItem","position":2,"name":"Childproofing","item":"https://www.alliancehandymanpros.com/childproofing/"},
-    {"@type":"ListItem","position":3,"name":"Childproofing Rye NY","item":"https://www.alliancehandymanpros.com/childproofing-rye-ny/"}
-  ]}</script>
-  <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Service",
-  "name": "Childproofing and Baby Proofing in Rye, NY",
-  "provider": {
-    "@type": "Organization",
-    "name": "Alliance Handyman Pros",
-    "url": "https://www.alliancehandymanpros.com",
-    "telephone": "+14755007126"
-  },
-  "areaServed": {
-    "@type": "City",
-    "name": "Rye",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Rye",
-      "addressRegion": "NY",
-      "postalCode": "10580",
-      "addressCountry": "US"
+  "@graph": [
+    {
+      "@type": "HomeAndConstructionBusiness",
+      "@id": "https://www.alliancehandymanpros.com/#localbusiness",
+      "name": "Alliance Handyman Pros",
+      "url": "https://www.alliancehandymanpros.com/",
+      "telephone": "+14755007126",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Greenwich",
+        "addressRegion": "CT",
+        "postalCode": "06830",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 41.0624245,
+        "longitude": -73.6005265
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "08:00",
+          "closes": "22:00"
+        }
+      ],
+      "sameAs": [
+        "https://maps.app.goo.gl/yfbVQVAkSL6RuPZ6A",
+        "https://www.google.com/maps/place/Alliance+Handyman+Pros/@41.0624245,-73.6005265,10z/data=!3m1!4b1!4m6!3m5!1s0x8ceb561c7f567f55:0xf27ff12b8ff4a93c!8m2!3d41.0624245!4d-73.6005265!16s%2Fg%2F11mzt3kt3p"
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "11",
+        "bestRating": "5",
+        "worstRating": "1"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.alliancehandymanpros.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Childproofing",
+          "item": "https://www.alliancehandymanpros.com/childproofing/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Childproofing Rye NY",
+          "item": "https://www.alliancehandymanpros.com/childproofing-rye-ny/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "name": "Childproofing and Baby Proofing in Rye, NY",
+      "provider": {
+        "@id": "https://www.alliancehandymanpros.com/#localbusiness"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "Rye",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Rye",
+          "addressRegion": "NY",
+          "postalCode": "10580",
+          "addressCountry": "US"
+        }
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "40.9807",
+        "longitude": "-73.6837"
+      },
+      "description": "Professional baby proofing including baby gate installation, furniture anchoring, cabinet locks, outlet covers, and cord management in Rye, NY.",
+      "serviceType": "Home Safety Installation"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do you install baby gates in Rye, NY?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Alliance Handyman Pros installs hardware mounted baby gates at the top and bottom of staircases in Rye and throughout Westchester County. Hardware mounted gates are anchored directly into the wall framing or a solid doorframe post and are required at the top of any staircase. We never use pressure mounted gates at stair applications."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What childproofing services do you offer in Rye?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We install hardware mounted baby gates at staircases, anchor dressers and bookshelves to the wall framing with anti tip straps, install cabinet and drawer locks, add outlet covers throughout the home, place corner and edge guards on sharp furniture, and manage window blind cords. We serve all of Rye including Greenhaven, Milton, Indian Village, and City Center."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How quickly can you come to Rye for childproofing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Same day and next day appointments are available most days in Rye. If your child is approaching the crawling or walking stage, call (475) 500-7126 and we will confirm the earliest available slot. Most Rye childproofing visits are complete in one to two hours."
+          }
+        }
+      ]
     }
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": "40.9807",
-    "longitude": "-73.6837"
-  },
-  "description": "Professional baby proofing including baby gate installation, furniture anchoring, cabinet locks, outlet covers, and cord management in Rye, NY.",
-  "serviceType": "Home Safety Installation",
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "11",
-    "bestRating": "5",
-    "worstRating": "1"
-  }
+  ]
 }
-</script>
-  <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
-    {"@type":"Question","name":"Do you install baby gates in Rye, NY?",
-      "acceptedAnswer":{"@type":"Answer","text":"Yes. Alliance Handyman Pros installs hardware mounted baby gates at the top and bottom of staircases in Rye and throughout Westchester County. Hardware mounted gates are anchored directly into the wall framing or a solid doorframe post and are required at the top of any staircase. We never use pressure mounted gates at stair applications."}},
-    {"@type":"Question","name":"What childproofing services do you offer in Rye?",
-      "acceptedAnswer":{"@type":"Answer","text":"We install hardware mounted baby gates at staircases, anchor dressers and bookshelves to the wall framing with anti tip straps, install cabinet and drawer locks, add outlet covers throughout the home, place corner and edge guards on sharp furniture, and manage window blind cords. We serve all of Rye including Greenhaven, Milton, Indian Village, and City Center."}},
-    {"@type":"Question","name":"How quickly can you come to Rye for childproofing?",
-      "acceptedAnswer":{"@type":"Answer","text":"Same day and next day appointments are available most days in Rye. If your child is approaching the crawling or walking stage, call (475) 500-7126 and we will confirm the earliest available slot. Most Rye childproofing visits are complete in one to two hours."}}
-  ]}</script>
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">

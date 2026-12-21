@@ -15,68 +15,178 @@
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://www.alliancehandymanpros.com/ahp-logo.png">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
-    {"@type":"ListItem","position":1,"name":"Home","item":"https://www.alliancehandymanpros.com/"},
-    {"@type":"ListItem","position":2,"name":"Grab Bar Installation","item":"https://www.alliancehandymanpros.com/grab-bar-installation/"},
-    {"@type":"ListItem","position":3,"name":"Grab Bar Installation New Canaan CT","item":"https://www.alliancehandymanpros.com/grab-bar-installation-new-canaan-ct/"}
-  ]}</script>
-  <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Service",
-  "name": "Grab Bar Installation New Canaan CT",
-  "provider": {
-    "@type": "Organization",
-    "name": "Alliance Handyman Pros",
-    "url": "https://www.alliancehandymanpros.com",
-    "telephone": "+14755007126"
-  },
-  "areaServed": {
-    "@type": "City",
-    "name": "New Canaan",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "New Canaan",
-      "addressRegion": "CT",
-      "postalCode": "06840",
-      "addressCountry": "US"
+  "@graph": [
+    {
+      "@type": "HomeAndConstructionBusiness",
+      "@id": "https://www.alliancehandymanpros.com/#localbusiness",
+      "name": "Alliance Handyman Pros",
+      "url": "https://www.alliancehandymanpros.com/",
+      "telephone": "+14755007126",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Greenwich",
+        "addressRegion": "CT",
+        "postalCode": "06830",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 41.0624245,
+        "longitude": -73.6005265
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "08:00",
+          "closes": "22:00"
+        }
+      ],
+      "sameAs": [
+        "https://maps.app.goo.gl/yfbVQVAkSL6RuPZ6A",
+        "https://www.google.com/maps/place/Alliance+Handyman+Pros/@41.0624245,-73.6005265,10z/data=!3m1!4b1!4m6!3m5!1s0x8ceb561c7f567f55:0xf27ff12b8ff4a93c!8m2!3d41.0624245!4d-73.6005265!16s%2Fg%2F11mzt3kt3p"
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "11",
+        "bestRating": "5",
+        "worstRating": "1"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.alliancehandymanpros.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Grab Bar Installation",
+          "item": "https://www.alliancehandymanpros.com/grab-bar-installation/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Grab Bar Installation New Canaan CT",
+          "item": "https://www.alliancehandymanpros.com/grab-bar-installation-new-canaan-ct/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "name": "Grab Bar Installation New Canaan CT",
+      "provider": {
+        "@id": "https://www.alliancehandymanpros.com/#localbusiness"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "New Canaan",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "New Canaan",
+          "addressRegion": "CT",
+          "postalCode": "06840",
+          "addressCountry": "US"
+        }
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "41.1468",
+        "longitude": "-73.4948"
+      },
+      "description": "Stud anchored grab bar installation for showers, bathtubs, and toilets in New Canaan, CT. Single bar labor from $235, with tile and fiberglass surrounds, plaster walls, and ADA height placement handled. Every bar tested at 250 lbs before we leave.",
+      "serviceType": "Grab Bar Installation",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Single Bar (Client Supplies Bar)",
+          "price": "235",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "Starter Safety Package 2 Bars",
+          "price": "361",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "Full Safety Package 3 Bars",
+          "price": "535",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "Premium Package Up to 6 Bars",
+          "price": "850",
+          "priceCurrency": "USD"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much does grab bar installation cost in New Canaan, CT?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A single bar is $235 for labor when you supply the bar. The Starter Safety Package is $361 for 2 bars with hardware included, the Full Safety Package is $535 for 3 bars, and the Premium Package covers up to 6 bars for $850. A tile or stone surcharge of $75 per bar applies for tile and fiberglass surrounds. Every price is fixed before we start, with no open ended hourly billing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you anchor grab bars into tile in New Canaan bathrooms?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Many New Canaan bathrooms have tile or fiberglass surrounds. We drill with a carbide tip bit at low speed and select the right anchor for the wall cavity behind the surround, protecting the tile the whole time. Where a stud sits behind the tile we anchor directly into it. A tile surcharge of $75 per bar applies. We have not cracked a tile on a properly executed installation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you install grab bars in New Canaan this week?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Same day and same week appointments are available most weeks throughout New Canaan and Fairfield County. If a family member is coming home from a hospital or rehab stay, we can often schedule around the discharge date so the bathroom is ready before they walk in the door."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What height should grab bars be installed at?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ADA guidance places horizontal grab bars 33 to 36 inches above the floor, with a 1.25 to 1.5 inch bar diameter and 1.5 inches of clearance from the wall. We set each bar to the height that works for the person using it within that range, confirm the placement with the occupant, and anchor for a minimum 250 lb load. We mark and confirm every position before drilling."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you supply the grab bars or do I buy them?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Both options work. We supply ADA compliant bars as part of the Starter, Full, and Premium packages, or we install bars you have already purchased at the client supplied rate starting at $235 for a single bar. If you supply your own, we confirm they meet the 250 lb ADA load standard before installing."
+          }
+        }
+      ]
     }
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": "41.1468",
-    "longitude": "-73.4948"
-  },
-  "description": "Stud anchored grab bar installation for showers, bathtubs, and toilets in New Canaan, CT. Single bar labor from $235, with tile and fiberglass surrounds, plaster walls, and ADA height placement handled. Every bar tested at 250 lbs before we leave.",
-  "serviceType": "Grab Bar Installation",
-  "offers": [
-    {"@type":"Offer","name":"Single Bar (Client Supplies Bar)","price":"235","priceCurrency":"USD"},
-    {"@type":"Offer","name":"Starter Safety Package 2 Bars","price":"361","priceCurrency":"USD"},
-    {"@type":"Offer","name":"Full Safety Package 3 Bars","price":"535","priceCurrency":"USD"},
-    {"@type":"Offer","name":"Premium Package Up to 6 Bars","price":"850","priceCurrency":"USD"}
-  ],
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "11",
-    "bestRating": "5",
-    "worstRating": "1"
-  }
+  ]
 }
-</script>
-  <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
-    {"@type":"Question","name":"How much does grab bar installation cost in New Canaan, CT?",
-      "acceptedAnswer":{"@type":"Answer","text":"A single bar is $235 for labor when you supply the bar. The Starter Safety Package is $361 for 2 bars with hardware included, the Full Safety Package is $535 for 3 bars, and the Premium Package covers up to 6 bars for $850. A tile or stone surcharge of $75 per bar applies for tile and fiberglass surrounds. Every price is fixed before we start, with no open ended hourly billing."}},
-    {"@type":"Question","name":"Can you anchor grab bars into tile in New Canaan bathrooms?",
-      "acceptedAnswer":{"@type":"Answer","text":"Yes. Many New Canaan bathrooms have tile or fiberglass surrounds. We drill with a carbide tip bit at low speed and select the right anchor for the wall cavity behind the surround, protecting the tile the whole time. Where a stud sits behind the tile we anchor directly into it. A tile surcharge of $75 per bar applies. We have not cracked a tile on a properly executed installation."}},
-    {"@type":"Question","name":"Can you install grab bars in New Canaan this week?",
-      "acceptedAnswer":{"@type":"Answer","text":"Yes. Same day and same week appointments are available most weeks throughout New Canaan and Fairfield County. If a family member is coming home from a hospital or rehab stay, we can often schedule around the discharge date so the bathroom is ready before they walk in the door."}},
-    {"@type":"Question","name":"What height should grab bars be installed at?",
-      "acceptedAnswer":{"@type":"Answer","text":"ADA guidance places horizontal grab bars 33 to 36 inches above the floor, with a 1.25 to 1.5 inch bar diameter and 1.5 inches of clearance from the wall. We set each bar to the height that works for the person using it within that range, confirm the placement with the occupant, and anchor for a minimum 250 lb load. We mark and confirm every position before drilling."}},
-    {"@type":"Question","name":"Do you supply the grab bars or do I buy them?",
-      "acceptedAnswer":{"@type":"Answer","text":"Both options work. We supply ADA compliant bars as part of the Starter, Full, and Premium packages, or we install bars you have already purchased at the client supplied rate starting at $235 for a single bar. If you supply your own, we confirm they meet the 250 lb ADA load standard before installing."}}
-  ]}</script>
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">

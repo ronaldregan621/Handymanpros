@@ -21,73 +21,137 @@
   <meta property="og:image" content="https://www.alliancehandymanpros.com/ahp-logo.png">
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.alliancehandymanpros.com/" },
-      { "@type": "ListItem", "position": 2, "name": "Furniture Assembly", "item": "https://www.alliancehandymanpros.com/furniture-assembly/" },
-      { "@type": "ListItem", "position": 3, "name": "Furniture Assembly Cost", "item": "https://www.alliancehandymanpros.com/pricing/furniture-assembly-cost/" }
-    ]
-  }
-  </script>
-  <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Service",
-  "name": "Furniture Assembly",
-  "provider": {
-    "@type": "LocalBusiness",
-    "name": "Alliance Handyman Pros",
-    "telephone": "+14755007126",
-    "url": "https://www.alliancehandymanpros.com",
-    "areaServed": "Fairfield County, CT"
-  },
-  "areaServed": "Fairfield County, CT",
-  "serviceType": "Furniture Assembly",
-  "description": "Furniture assembly in Fairfield County CT for IKEA, Wayfair, West Elm, Pottery Barn, Restoration Hardware, Crate and Barrel, Article, and CB2. Alliance Handyman Pros charges one flat rate per visit that covers the full job regardless of time, quoted before you book, rather than an open hourly meter.",
-  "priceRange": "$$",
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "11",
-    "bestRating": "5",
-    "worstRating": "1"
-  }
-}
-</script>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "Do you charge by the hour for furniture assembly?",
-        "acceptedAnswer": { "@type": "Answer", "text": "No. Alliance Handyman Pros charges one flat rate per visit that covers the full job regardless of how long it takes. Many assembly services in Fairfield County run an hourly meter that starts at $52 or more per hour, so a slow build or a tricky piece keeps adding to your bill. Our flat rate is quoted before you book, so the number you agree to is the number you pay." }
+  "@graph": [
+    {
+      "@type": "HomeAndConstructionBusiness",
+      "@id": "https://www.alliancehandymanpros.com/#localbusiness",
+      "name": "Alliance Handyman Pros",
+      "url": "https://www.alliancehandymanpros.com/",
+      "telephone": "+14755007126",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Greenwich",
+        "addressRegion": "CT",
+        "postalCode": "06830",
+        "addressCountry": "US"
       },
-      {
-        "@type": "Question",
-        "name": "How is the flat rate for my furniture assembly set?",
-        "acceptedAnswer": { "@type": "Answer", "text": "We look at what you actually need assembled: how many pieces, how complex each one is, whether any tall items need wall anchoring, and the brand and material. From that we quote one flat rate before you book. There is no assessment fee and no open tab. You approve the price up front, then we show up and finish the job at that price." }
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 41.0624245,
+        "longitude": -73.6005265
       },
-      {
-        "@type": "Question",
-        "name": "Does a big sectional or a full bedroom set cost more than a single piece?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Larger jobs and multi piece sets factor into the flat rate we quote, because more pieces and more complex builds take more work. The difference is that we tell you the full price before we start, so a big sectional, a PAX wardrobe wall, or a complete bedroom set does not turn into a surprise. On an hourly service the same multi piece job commonly climbs to $156 to $260 or more once the meter runs, which is exactly the open ended math we remove." }
-      },
-      {
-        "@type": "Question",
-        "name": "Do you anchor tall pieces to the wall, and is that extra?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Yes, we anchor every tall piece such as bookshelves, wardrobes, and dressers to the wall studs, and it is part of the job rather than an add on line. IKEA ships anti tip straps with most tall furniture and we install them to studs as a standard step. Unanchored tall furniture is a real safety hazard, especially in homes with young children, so we never treat anchoring as optional." }
-      },
-      {
-        "@type": "Question",
-        "name": "Can you assemble furniture the same day in Fairfield County?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Yes. We offer same day and next day visits across Greenwich, Darien, Westport, Stamford, Norwalk, and the rest of Fairfield County. Call (475) 500-7126 or book online to check the next open slot and get your flat rate quoted before you commit." }
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "08:00",
+          "closes": "22:00"
+        }
+      ],
+      "sameAs": [
+        "https://maps.app.goo.gl/yfbVQVAkSL6RuPZ6A",
+        "https://www.google.com/maps/place/Alliance+Handyman+Pros/@41.0624245,-73.6005265,10z/data=!3m1!4b1!4m6!3m5!1s0x8ceb561c7f567f55:0xf27ff12b8ff4a93c!8m2!3d41.0624245!4d-73.6005265!16s%2Fg%2F11mzt3kt3p"
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "11",
+        "bestRating": "5",
+        "worstRating": "1"
       }
-    ]
-  }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.alliancehandymanpros.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Furniture Assembly",
+          "item": "https://www.alliancehandymanpros.com/furniture-assembly/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Furniture Assembly Cost",
+          "item": "https://www.alliancehandymanpros.com/pricing/furniture-assembly-cost/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "name": "Furniture Assembly",
+      "provider": {
+        "@id": "https://www.alliancehandymanpros.com/#localbusiness"
+      },
+      "areaServed": "Fairfield County, CT",
+      "serviceType": "Furniture Assembly",
+      "description": "Furniture assembly in Fairfield County CT for IKEA, Wayfair, West Elm, Pottery Barn, Restoration Hardware, Crate and Barrel, Article, and CB2. Alliance Handyman Pros charges one flat rate per visit that covers the full job regardless of time, quoted before you book, rather than an open hourly meter.",
+      "priceRange": "$$"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do you charge by the hour for furniture assembly?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Alliance Handyman Pros charges one flat rate per visit that covers the full job regardless of how long it takes. Many assembly services in Fairfield County run an hourly meter that starts at $52 or more per hour, so a slow build or a tricky piece keeps adding to your bill. Our flat rate is quoted before you book, so the number you agree to is the number you pay."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is the flat rate for my furniture assembly set?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We look at what you actually need assembled: how many pieces, how complex each one is, whether any tall items need wall anchoring, and the brand and material. From that we quote one flat rate before you book. There is no assessment fee and no open tab. You approve the price up front, then we show up and finish the job at that price."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does a big sectional or a full bedroom set cost more than a single piece?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Larger jobs and multi piece sets factor into the flat rate we quote, because more pieces and more complex builds take more work. The difference is that we tell you the full price before we start, so a big sectional, a PAX wardrobe wall, or a complete bedroom set does not turn into a surprise. On an hourly service the same multi piece job commonly climbs to $156 to $260 or more once the meter runs, which is exactly the open ended math we remove."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you anchor tall pieces to the wall, and is that extra?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, we anchor every tall piece such as bookshelves, wardrobes, and dressers to the wall studs, and it is part of the job rather than an add on line. IKEA ships anti tip straps with most tall furniture and we install them to studs as a standard step. Unanchored tall furniture is a real safety hazard, especially in homes with young children, so we never treat anchoring as optional."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you assemble furniture the same day in Fairfield County?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We offer same day and next day visits across Greenwich, Darien, Westport, Stamford, Norwalk, and the rest of Fairfield County. Call (475) 500-7126 or book online to check the next open slot and get your flat rate quoted before you commit."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">

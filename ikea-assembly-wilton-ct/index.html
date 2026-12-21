@@ -15,62 +15,140 @@
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://www.alliancehandymanpros.com/ahp-logo.png">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
-    {"@type":"ListItem","position":1,"name":"Home","item":"https://www.alliancehandymanpros.com/"},
-    {"@type":"ListItem","position":2,"name":"IKEA Assembly","item":"https://www.alliancehandymanpros.com/ikea-assembly/"},
-    {"@type":"ListItem","position":3,"name":"IKEA Assembly Wilton CT","item":"https://www.alliancehandymanpros.com/ikea-assembly-wilton-ct/"}
-  ]}</script>
-  <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Service",
-  "name": "IKEA Furniture Assembly Wilton CT",
-  "provider": {
-    "@type": "LocalBusiness",
-    "name": "Alliance Handyman Pros",
-    "telephone": "+14755007126",
-    "url": "https://www.alliancehandymanpros.com",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Wilton",
-      "addressRegion": "CT",
-      "postalCode": "06897",
-      "addressCountry": "US"
+  "@graph": [
+    {
+      "@type": "HomeAndConstructionBusiness",
+      "@id": "https://www.alliancehandymanpros.com/#localbusiness",
+      "name": "Alliance Handyman Pros",
+      "url": "https://www.alliancehandymanpros.com/",
+      "telephone": "+14755007126",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Greenwich",
+        "addressRegion": "CT",
+        "postalCode": "06830",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 41.0624245,
+        "longitude": -73.6005265
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "08:00",
+          "closes": "22:00"
+        }
+      ],
+      "sameAs": [
+        "https://maps.app.goo.gl/yfbVQVAkSL6RuPZ6A",
+        "https://www.google.com/maps/place/Alliance+Handyman+Pros/@41.0624245,-73.6005265,10z/data=!3m1!4b1!4m6!3m5!1s0x8ceb561c7f567f55:0xf27ff12b8ff4a93c!8m2!3d41.0624245!4d-73.6005265!16s%2Fg%2F11mzt3kt3p"
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "11",
+        "bestRating": "5",
+        "worstRating": "1"
+      }
     },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": "41.1954",
-      "longitude": "-73.4379"
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.alliancehandymanpros.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "IKEA Assembly",
+          "item": "https://www.alliancehandymanpros.com/ikea-assembly/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "IKEA Assembly Wilton CT",
+          "item": "https://www.alliancehandymanpros.com/ikea-assembly-wilton-ct/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "name": "IKEA Furniture Assembly Wilton CT",
+      "provider": {
+        "@id": "https://www.alliancehandymanpros.com/#localbusiness"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "Wilton"
+      },
+      "description": "Professional IKEA furniture assembly in Wilton, CT. PAX wardrobes, KALLAX shelving, HEMNES dressers, MALM beds, BESTA units, and BILLY bookcases assembled with wall anchoring included.",
+      "serviceType": "IKEA Furniture Assembly"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do you assemble IKEA furniture in Wilton, CT?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We serve Wilton and all of Fairfield County with same day IKEA assembly. We handle PAX wardrobes, KALLAX shelving, HEMNES dressers, MALM bed frames, BESTA units, BILLY bookcases, and everything else in the IKEA catalog. Kids rooms and bunk setups are among our most common Wilton jobs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does IKEA assembly cost in Wilton?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Alliance Handyman Pros charges a flat visit rate regardless of how long the job takes. On TaskRabbit, IKEA assembly through its IKEA service is a fixed price per item, and other assembly is at the Tasker's hourly rate plus TaskRabbit's fees. Our flat rate is fixed upfront."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you assemble bunk beds and kids room furniture in Wilton?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Wilton is a family town and kids rooms are a big part of our work here. We assemble bunk beds, MALM and HEMNES dressers, and KALLAX storage, and we anchor every dresser and tall piece into the studs so a busy kids room stays safe. Wall anchoring is included."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you anchor IKEA furniture to the wall in Wilton?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Wall anchoring is included on every tall piece including PAX wardrobes, HEMNES dressers, MALM chests, and BILLY bookcases. This matters most in kids rooms. In Wilton homes with plaster walls or non standard stud spacing, we use the appropriate anchors for the wall type."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How quickly can you come for IKEA assembly in Wilton?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We offer same day and next day visits across Wilton and all of Fairfield County. Book online or call (475) 500-7126 to check today's availability."
+          }
+        }
+      ]
     }
-  },
-  "areaServed": {
-    "@type": "City",
-    "name": "Wilton"
-  },
-  "description": "Professional IKEA furniture assembly in Wilton, CT. PAX wardrobes, KALLAX shelving, HEMNES dressers, MALM beds, BESTA units, and BILLY bookcases assembled with wall anchoring included.",
-  "serviceType": "IKEA Furniture Assembly",
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "11",
-    "bestRating": "5",
-    "worstRating": "1"
-  }
+  ]
 }
-</script>
-  <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
-    {"@type":"Question","name":"Do you assemble IKEA furniture in Wilton, CT?",
-      "acceptedAnswer":{"@type":"Answer","text":"Yes. We serve Wilton and all of Fairfield County with same day IKEA assembly. We handle PAX wardrobes, KALLAX shelving, HEMNES dressers, MALM bed frames, BESTA units, BILLY bookcases, and everything else in the IKEA catalog. Kids rooms and bunk setups are among our most common Wilton jobs."}},
-    {"@type":"Question","name":"How much does IKEA assembly cost in Wilton?",
-      "acceptedAnswer":{"@type":"Answer","text":"Alliance Handyman Pros charges a flat visit rate regardless of how long the job takes. On TaskRabbit, IKEA assembly through its IKEA service is a fixed price per item, and other assembly is at the Tasker's hourly rate plus TaskRabbit's fees. Our flat rate is fixed upfront."}},
-    {"@type":"Question","name":"Can you assemble bunk beds and kids room furniture in Wilton?",
-      "acceptedAnswer":{"@type":"Answer","text":"Yes. Wilton is a family town and kids rooms are a big part of our work here. We assemble bunk beds, MALM and HEMNES dressers, and KALLAX storage, and we anchor every dresser and tall piece into the studs so a busy kids room stays safe. Wall anchoring is included."}},
-    {"@type":"Question","name":"Do you anchor IKEA furniture to the wall in Wilton?",
-      "acceptedAnswer":{"@type":"Answer","text":"Yes. Wall anchoring is included on every tall piece including PAX wardrobes, HEMNES dressers, MALM chests, and BILLY bookcases. This matters most in kids rooms. In Wilton homes with plaster walls or non standard stud spacing, we use the appropriate anchors for the wall type."}},
-    {"@type":"Question","name":"How quickly can you come for IKEA assembly in Wilton?",
-      "acceptedAnswer":{"@type":"Answer","text":"We offer same day and next day visits across Wilton and all of Fairfield County. Book online or call (475) 500-7126 to check today's availability."}}
-  ]}</script>
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">

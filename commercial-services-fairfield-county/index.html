@@ -27,114 +27,175 @@
   <meta property="og:image" content="https://www.alliancehandymanpros.com/ahp-logo.png">
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.alliancehandymanpros.com/" },
-      { "@type": "ListItem", "position": 2, "name": "Commercial & Property Management Services", "item": "https://www.alliancehandymanpros.com/commercial-services-fairfield-county/" }
-    ]
-  }
-  </script>
-  <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Service",
-  "name": "Commercial & Property Management Maintenance",
-  "provider": {
-    "@type": "LocalBusiness",
-    "name": "Alliance Handyman Pros",
-    "telephone": "+1-475-500-7126",
-    "email": "alliancehandymanpros@gmail.com",
-    "url": "https://www.alliancehandymanpros.com",
-    "areaServed": "Fairfield County, CT"
-  },
-  "areaServed": "Fairfield County, CT",
-  "description": "Recurring scheduled maintenance for condo and HOA associations, office and retail facilities, and multi tenant buildings across Fairfield County, CT. One point of contact, consolidated monthly invoicing, fire and smoke detector compliance documentation, bulb and battery upkeep, LED upgrades, and common area punch lists. Serving Greenwich, Darien, New Canaan, Westport, Wilton, Stamford, and Norwalk.",
-  "serviceType": "Commercial Building Maintenance",
-  "offers": [
+  "@graph": [
     {
-      "@type": "Offer",
-      "itemOffered": {
-        "@type": "Service",
-        "name": "Scheduled Monthly and Quarterly Maintenance Visits"
+      "@type": "HomeAndConstructionBusiness",
+      "@id": "https://www.alliancehandymanpros.com/#localbusiness",
+      "name": "Alliance Handyman Pros",
+      "url": "https://www.alliancehandymanpros.com/",
+      "telephone": "+14755007126",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Greenwich",
+        "addressRegion": "CT",
+        "postalCode": "06830",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 41.0624245,
+        "longitude": -73.6005265
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "08:00",
+          "closes": "22:00"
+        }
+      ],
+      "sameAs": [
+        "https://maps.app.goo.gl/yfbVQVAkSL6RuPZ6A",
+        "https://www.google.com/maps/place/Alliance+Handyman+Pros/@41.0624245,-73.6005265,10z/data=!3m1!4b1!4m6!3m5!1s0x8ceb561c7f567f55:0xf27ff12b8ff4a93c!8m2!3d41.0624245!4d-73.6005265!16s%2Fg%2F11mzt3kt3p"
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "11",
+        "bestRating": "5",
+        "worstRating": "1"
       }
     },
     {
-      "@type": "Offer",
-      "itemOffered": {
-        "@type": "Service",
-        "name": "Fire and Smoke Detector Compliance Documentation"
-      }
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.alliancehandymanpros.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Commercial & Property Management Services",
+          "item": "https://www.alliancehandymanpros.com/commercial-services-fairfield-county/"
+        }
+      ]
     },
     {
-      "@type": "Offer",
-      "itemOffered": {
-        "@type": "Service",
-        "name": "Bulb, Battery, and Fixture Upkeep"
-      }
+      "@type": "Service",
+      "name": "Commercial & Property Management Maintenance",
+      "provider": {
+        "@id": "https://www.alliancehandymanpros.com/#localbusiness"
+      },
+      "areaServed": "Fairfield County, CT",
+      "description": "Recurring scheduled maintenance for condo and HOA associations, office and retail facilities, and multi tenant buildings across Fairfield County, CT. One point of contact, consolidated monthly invoicing, fire and smoke detector compliance documentation, bulb and battery upkeep, LED upgrades, and common area punch lists. Serving Greenwich, Darien, New Canaan, Westport, Wilton, Stamford, and Norwalk.",
+      "serviceType": "Commercial Building Maintenance",
+      "offers": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Scheduled Monthly and Quarterly Maintenance Visits"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Fire and Smoke Detector Compliance Documentation"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Bulb, Battery, and Fixture Upkeep"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Common Area and Turnover Punch Lists"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Commercial LED Upgrades"
+          }
+        }
+      ]
     },
     {
-      "@type": "Offer",
-      "itemOffered": {
-        "@type": "Service",
-        "name": "Common Area and Turnover Punch Lists"
-      }
-    },
-    {
-      "@type": "Offer",
-      "itemOffered": {
-        "@type": "Service",
-        "name": "Commercial LED Upgrades"
-      }
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do you work with condo and HOA associations in Fairfield County?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Condo and HOA associations are one of our core commercial relationships, including waterfront condo associations and older historic buildings where the work calls for a careful hand. We handle common area lighting, hallway and stairwell fixtures, detector compliance, and recurring punch lists on a scheduled basis, with one point of contact for the board or the property manager and a single consolidated invoice."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can one vendor really cover many small jobs across multiple buildings?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "That is exactly the model. Instead of calling a different trade for every bulb, loose handrail, sticking door, or detector battery across your portfolio, you batch the list and we clear it on a scheduled visit. One point of contact, one service record format for every building, and one monthly invoice covering all locations."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you offer consolidated invoicing and net 30 terms?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. For property managers and associations running multiple buildings, we consolidate every location onto a single monthly invoice with net 30 terms. Each line shows the building, the work performed, and the date, so the documentation drops straight into your building files and board reporting."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you handle fire and smoke detector compliance documentation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We test smoke and CO detectors, replace batteries and end of life units, and confirm coverage against Connecticut code, then provide a written record of every unit by location, battery status, manufacture date, and condition. That record satisfies your annual testing documentation requirement and goes on file for the fire marshal and your insurer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How fast do you respond between scheduled visits?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Scheduled accounts get priority. Most days we have same day and next day availability for the items that cannot wait for the next planned visit, a dark stairwell, a failed entry door closer, a turnover unit that has to show tomorrow. You call one number and a real local crew member who already knows your building responds, not an app dispatching a stranger."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is a building walkthrough and does it cost anything?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is a no charge visit where we walk your property or portfolio with you, log the recurring tasks, note ceiling heights and access requirements, and quote a scheduled maintenance plan in writing before any work begins. Call (475) 500-7126 or email alliancehandymanpros@gmail.com to set one up."
+          }
+        }
+      ]
     }
-  ],
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "11",
-    "bestRating": "5",
-    "worstRating": "1"
-  }
+  ]
 }
-</script>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "Do you work with condo and HOA associations in Fairfield County?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Yes. Condo and HOA associations are one of our core commercial relationships, including waterfront condo associations and older historic buildings where the work calls for a careful hand. We handle common area lighting, hallway and stairwell fixtures, detector compliance, and recurring punch lists on a scheduled basis, with one point of contact for the board or the property manager and a single consolidated invoice." }
-      },
-      {
-        "@type": "Question",
-        "name": "Can one vendor really cover many small jobs across multiple buildings?",
-        "acceptedAnswer": { "@type": "Answer", "text": "That is exactly the model. Instead of calling a different trade for every bulb, loose handrail, sticking door, or detector battery across your portfolio, you batch the list and we clear it on a scheduled visit. One point of contact, one service record format for every building, and one monthly invoice covering all locations." }
-      },
-      {
-        "@type": "Question",
-        "name": "Do you offer consolidated invoicing and net 30 terms?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Yes. For property managers and associations running multiple buildings, we consolidate every location onto a single monthly invoice with net 30 terms. Each line shows the building, the work performed, and the date, so the documentation drops straight into your building files and board reporting." }
-      },
-      {
-        "@type": "Question",
-        "name": "Do you handle fire and smoke detector compliance documentation?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Yes. We test smoke and CO detectors, replace batteries and end of life units, and confirm coverage against Connecticut code, then provide a written record of every unit by location, battery status, manufacture date, and condition. That record satisfies your annual testing documentation requirement and goes on file for the fire marshal and your insurer." }
-      },
-      {
-        "@type": "Question",
-        "name": "How fast do you respond between scheduled visits?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Scheduled accounts get priority. Most days we have same day and next day availability for the items that cannot wait for the next planned visit, a dark stairwell, a failed entry door closer, a turnover unit that has to show tomorrow. You call one number and a real local crew member who already knows your building responds, not an app dispatching a stranger." }
-      },
-      {
-        "@type": "Question",
-        "name": "What is a building walkthrough and does it cost anything?",
-        "acceptedAnswer": { "@type": "Answer", "text": "It is a no charge visit where we walk your property or portfolio with you, log the recurring tasks, note ceiling heights and access requirements, and quote a scheduled maintenance plan in writing before any work begins. Call (475) 500-7126 or email alliancehandymanpros@gmail.com to set one up." }
-      }
-    ]
-  }
   </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
