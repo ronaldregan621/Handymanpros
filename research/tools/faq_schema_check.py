@@ -5,9 +5,9 @@ Visible FAQ patterns on this site:
   B) details.faq-item with <summary> (minus .faq-plus) and .faq-answer
 Visible content is the source of truth.
 
-Usage:
-  faq_sync.py <repo> --check        report mismatches (exit 1 if any)
-  faq_sync.py <repo> --fix          rewrite FAQPage nodes from the visible FAQ; remove FAQPage when no visible FAQ
+Usage (needs beautifulsoup4 + lxml):
+  faq_schema_check.py <repo> --check        report mismatches (exit 1 if any)
+  faq_schema_check.py <repo> --fix          rewrite FAQPage nodes from the visible FAQ; remove FAQPage when no visible FAQ
 """
 import copy, json, os, re, sys
 from bs4 import BeautifulSoup, NavigableString
